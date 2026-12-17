@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://humanbridgeproject.github.io/sitemap.xml
+
+# HumanBridge AI catalog
+# ARD manifest
+https://humanbridgeproject.github.io/.well-known/ard.json
+
+# AI catalog
+https://humanbridgeproject.github.io/.well-known/ai-catalog.json
