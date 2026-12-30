@@ -2,17 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://humanbridgeproject.github.io/</loc>
-  </url>
-  <url>
-    <loc>https://humanbridgeproject.github.io/llms.txt</loc>
-  </url>
-  <url>
-    <loc>https://humanbridgeproject.github.io/.well-known/ard.json</loc>
-  </url>
-  <url>
-    <loc>https://humanbridgeproject.github.io/.well-known/ai-catalog.json</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://humanbridgeproject.github.io/agent-discovery.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
