@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-# Sitemap for search-engine discovery
-Sitemap: https://humanbridgeproject.github.io/sitemap.txt
+# Canonical XML sitemap for search engines
+Sitemap: https://humanbridgeproject.github.io/sitemap.xml
 
-# HumanBridge Agent Resource Discovery
+# Agentic Resource Discovery manifest
 Agentmap: https://humanbridgeproject.github.io/.well-known/ard.json
