@@ -1,9 +1,40 @@
+# Search and user-requested retrieval are allowed; model-training crawlers are separate.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /
+
 User-agent: *
 Allow: /
 
-# Canonical XML sitemap for search engines
+# Canonical XML sitemap
 Sitemap: https://humanbridgeproject.github.io/humanbridge-sitemap.xml
 
 # Agentic Resource Discovery manifest
 Agentmap: https://humanbridgeproject.github.io/.well-known/ard.json
-Sitemap: https://humanbridgeproject.github.io/sitemap.txt
